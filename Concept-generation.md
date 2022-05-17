@@ -1,4 +1,4 @@
-# Establishing functions:
+# 4.1 Establishing functions:
 
 | Sl.No | Functions from User perspective | Functions from Designer perspective |
 |-------|---------------------------------|-------------------------------------|
@@ -13,3 +13,20 @@
 |  6   |  Hang the clock on the wall      |    Provide provision to hang the clock on the wall      |
 |   7  |  Set date and month      |  Provide provision to set date and month        |
 |  8   |      turn on and off the clock  |  Provide provision to turn on and off the clock        |
+
+#  4.2 Function tree
+<img width="914" alt="Screenshot 2022-05-17 164625" src="https://user-images.githubusercontent.com/104886405/168799381-f4ad8214-d297-436a-8706-c2d3b3571ad6.png">
+
+#  4.3 morphological chart
+<img width="899" alt="Screenshot 2022-05-17 165132" src="https://user-images.githubusercontent.com/104886405/168799884-58bbe7e0-c8be-466f-9043-1fdfa669342c.png">
+<img width="898" alt="Screenshot 2022-05-17 165241" src="https://user-images.githubusercontent.com/104886405/168799993-59f22685-ce06-4923-bbfe-ac04c3e34d54.png">
+
+# 4.4 Generated concepts
+
+### Design 1:
+
+
+
+
+
+
