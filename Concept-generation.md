@@ -19,7 +19,8 @@
 
 #  4.3 morphological chart
 <img width="899" alt="Screenshot 2022-05-17 165132" src="https://user-images.githubusercontent.com/104886405/168799884-58bbe7e0-c8be-466f-9043-1fdfa669342c.png">
-<img width="898" alt="Screenshot 2022-05-17 165241" src="https://user-images.githubusercontent.com/104886405/168799993-59f22685-ce06-4923-bbfe-ac04c3e34d54.png">
+<img width="899" alt="Screenshot 2022-05-17 171731" src="https://user-images.githubusercontent.com/104886405/168804168-dd26d4ff-a71b-42c3-8c3d-180691cf7301.png">
+
 
 # 4.4 Generated concepts
 
