@@ -4,8 +4,8 @@
 
 ## 5.2 Selected design
 
-## Product architecture
+## 5.3 Product architecture
 
-Function clustering
+## 5.4 Function clustering
 
-Interaction between subsystems
+## 5.5 Interaction between subsystems
